@@ -51,7 +51,7 @@ To see how steady an answer is, sort by `category`, `question_id` and `engine` a
 ## What is here
 
 - [Head to Head](https://github.com/Broadcastwell/head-to-head-2026-10): See who the engines pick when a buyer asks A or B. 900 answers. DOI [10.5281/zenodo.23202939](https://doi.org/10.5281/zenodo.23202939).
-- [State of GEO 2026](https://github.com/Broadcastwell/state-of-geo-2026): See which websites one engine cited in 860 answers, July 2026. DOI [10.5281/zenodo.21537014](https://doi.org/10.5281/zenodo.21537014).
+- [State of GEO 2026](https://github.com/Broadcastwell/state-of-geo-2026): See which websites one engine cited in 860 answers, July 2026. DOI [10.5281/zenodo.21537013](https://doi.org/10.5281/zenodo.21537013).
 - [Wrong About You](https://github.com/Broadcastwell/wrong-about-you-2026-10): Read what five engines state about 70 software vendors. Team review is in progress, and no statement is analyst verified. CC BY 4.0. DOI [10.5281/zenodo.23270124](https://doi.org/10.5281/zenodo.23270124).
 - [The AI Written RFP](https://github.com/Broadcastwell/ai-written-rfp-2026-10): See which requirements the engines list before they name a vendor. Team review is in progress. DOI [10.5281/zenodo.23271935](https://doi.org/10.5281/zenodo.23271935).
 - [The Agent Gap](https://github.com/Broadcastwell/agent-gap-2026-10): See where one AI agent got stuck on 70 vendor websites. DOI [10.5281/zenodo.23197560](https://doi.org/10.5281/zenodo.23197560).
@@ -61,7 +61,7 @@ To see how steady an answer is, sort by `category`, `question_id` and `engine` a
 
 The largest file is not on GitHub: [the Absence Index](https://index.broadcastwell.com), 286 companies in 14 categories, September 2026, with every published answer. DOI [10.5281/zenodo.22907695](https://doi.org/10.5281/zenodo.22907695). [Every figure comes from the published method, v1.1.](https://broadcastwell.com/methodology)
 
-Also free to read: [Shortlist Gap](https://doi.org/10.5281/zenodo.22982426), [what AI visibility costs](https://doi.org/10.5281/zenodo.22982430), [run to run noise](https://doi.org/10.5281/zenodo.22982432) and [The Absence Manual](https://docs.broadcastwell.com).
+Also free to read: [Shortlist Gap](https://doi.org/10.5281/zenodo.22982425), [what AI visibility costs](https://doi.org/10.5281/zenodo.22982429), [run to run noise](https://doi.org/10.5281/zenodo.22982431) and [The Absence Manual](https://docs.broadcastwell.com).
 
 Where these files name a company: observed answers on stated dates, not a ranking and not a judgment of product quality.
 

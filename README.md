@@ -14,11 +14,13 @@ We ask AI engines three questions your buyers ask. No card and no account needed
 
 - [The Absence Index](https://index.broadcastwell.com): 286 companies in 14 categories, September 2026. Observed answers on stated dates, not a ranking. DOI [10.5281/zenodo.22907695](https://doi.org/10.5281/zenodo.22907695).
 - [The 2026 State of GEO](https://broadcastwell.com/state-of-geo), with [open datasets](https://github.com/Broadcastwell/state-of-geo-2026).
-- [Wrong About You](https://github.com/Broadcastwell/wrong-about-you-2026-10): what five AI engines state about 70 software vendors. No statement in it has been verified by an analyst yet. DOI [10.5281/zenodo.23270124](https://doi.org/10.5281/zenodo.23270124).
+- [Wrong About You](https://github.com/Broadcastwell/wrong-about-you-2026-10): what five AI engines state about 70 software vendors. Its review caveat stays: no statement is analyst verified. DOI [10.5281/zenodo.23270124](https://doi.org/10.5281/zenodo.23270124). CC BY 4.0.
 - [Head to Head](https://github.com/Broadcastwell/head-to-head-2026-10): who the engines pick when a buyer asks A or B. DOI [10.5281/zenodo.23202939](https://doi.org/10.5281/zenodo.23202939).
 - Three more studies: [Shortlist Gap](https://doi.org/10.5281/zenodo.22982426), [what AI visibility costs](https://doi.org/10.5281/zenodo.22982430) and [run to run noise](https://doi.org/10.5281/zenodo.22982432).
 - [The Absence Manual](https://docs.broadcastwell.com), free to read, no form.
 
-How we count: [the published method, v1.1](https://broadcastwell.com/methodology).
+[Every figure comes from the published method, v1.1.](https://broadcastwell.com/methodology)
+
+Delivery lead: Priya Nair, Management Consultant.
 
 Broadcastwell LLC, 517 E Kirkwood Ave, Bloomington, IN 47408. [hello@broadcastwell.com](mailto:hello@broadcastwell.com)

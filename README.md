@@ -1,29 +1,24 @@
 # Broadcastwell
 
-We build and maintain buyer answers on your own site. We use published sources, agree the work before payment and keep the dated receipts.
+When buyers ask AI, does it name you?
 
-## Choose the work you need
+Broadcastwell is AI visibility software for companies. We ask five AI engines the questions your buyers ask, keep every answer, and write the page for each question that leaves you out. The five are ChatGPT, Claude, Perplexity, Google AI Overviews and Google AI Mode.
 
-The five engines are ChatGPT, Claude, Perplexity, Google AI Overviews and Google AI Mode. We report work shipped, observed engine answers, referred visits and verified opportunities separately. An engine answer can change on a refresh.
+[What it does](https://app.broadcastwell.com/why-broadcastwell) | [Plans and prices](https://app.broadcastwell.com/fix/pricing) | [Sample account, a company we made up](https://app.broadcastwell.com/sample-account/home) | [Connect your tools](https://app.broadcastwell.com/connect)
 
-[Compare plans](https://broadcastwell.com/pricing) | [Terms dated 26 October 2026](https://broadcastwell.com/terms#2026-10-26-answer-operations-v2) | [Talk to us](https://broadcastwell.com/contact)
+## Check three questions, free
+
+We ask AI engines three questions your buyers ask. No card and no account needed. You read every answer in full, with the companies it names and the pages it cites. [Start here](https://app.broadcastwell.com/start).
 
 ## Read the evidence
 
-- [The Absence Index](https://index.broadcastwell.com): 286 vendors across 14 categories in the September 2026 release. Dated observations, with answers and sources, rather than a ranking. DOI [10.5281/zenodo.22907695](https://doi.org/10.5281/zenodo.22907695).
+- [The Absence Index](https://index.broadcastwell.com): 286 companies in 14 categories, September 2026. Observed answers on stated dates, not a ranking. DOI [10.5281/zenodo.22907695](https://doi.org/10.5281/zenodo.22907695).
 - [The 2026 State of GEO](https://broadcastwell.com/state-of-geo), with [open datasets](https://github.com/Broadcastwell/state-of-geo-2026).
-- [Engine divergence](https://broadcastwell.com/engine-divergence), the published Volume III.
-- [Wrong About You, Study 6: data and review ledger](https://github.com/Broadcastwell/wrong-about-you-2026-10). Its published review caveat is retained: no statement is analyst verified. DOI [10.5281/zenodo.23270124](https://doi.org/10.5281/zenodo.23270124). CC BY 4.0.
-- [Head to Head: data and method](https://github.com/Broadcastwell/head-to-head-2026-10). DOI [10.5281/zenodo.23202939](https://doi.org/10.5281/zenodo.23202939).
-- Three published studies: [Shortlist Gap](https://doi.org/10.5281/zenodo.22982426), [AI visibility vendor pricing](https://doi.org/10.5281/zenodo.22982430), and [run to run variation](https://doi.org/10.5281/zenodo.22982432).
-- [The Absence Manual](https://docs.broadcastwell.com), free to read without a form.
+- [Wrong About You](https://github.com/Broadcastwell/wrong-about-you-2026-10): what five AI engines state about 70 software vendors. No statement in it has been verified by an analyst yet. DOI [10.5281/zenodo.23270124](https://doi.org/10.5281/zenodo.23270124).
+- [Head to Head](https://github.com/Broadcastwell/head-to-head-2026-10): who the engines pick when a buyer asks A or B. DOI [10.5281/zenodo.23202939](https://doi.org/10.5281/zenodo.23202939).
+- Three more studies: [Shortlist Gap](https://doi.org/10.5281/zenodo.22982426), [what AI visibility costs](https://doi.org/10.5281/zenodo.22982430) and [run to run noise](https://doi.org/10.5281/zenodo.22982432).
+- [The Absence Manual](https://docs.broadcastwell.com), free to read, no form.
 
-[Every figure comes from the published method, v1.1.](https://broadcastwell.com/methodology)
+How we count: [the published method, v1.1](https://broadcastwell.com/methodology).
 
-[Free 10 question check, one engine](https://audit.broadcastwell.com). No email needed.
-
-Broadcastwell LLC. 517 E Kirkwood Ave, Bloomington, IN 47408. We work as management consultants, AI engineers, AI architects and specialists, and researchers.
-
-Delivery lead: Priya Nair, Management Consultant.
-
-[Company facts](https://broadcastwell.com/company-facts) | [hello@broadcastwell.com](mailto:hello@broadcastwell.com)
+Broadcastwell LLC, 517 E Kirkwood Ave, Bloomington, IN 47408. [hello@broadcastwell.com](mailto:hello@broadcastwell.com)

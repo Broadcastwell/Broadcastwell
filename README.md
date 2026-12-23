@@ -6,6 +6,12 @@ Broadcastwell is AI visibility software for companies. We ask five AI engines th
 
 [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers might ask, and you can change each one. No card and no account needed.
 
+## Plans and prices
+
+Broadcastwell Fix is $49 a month, Growth is $199 a month and Done for you is $790 a month. Each is billed monthly, with no minimum term. The check with three questions is free. Our older services take no new orders. Prices of 23 December 2026. Today's prices are always on [the price page](https://broadcastwell.com/pricing).
+
+Comparing tools? See [AI visibility software compared](https://app.broadcastwell.com/compare) and [the questions buyers ask before they choose](https://app.broadcastwell.com/answers).
+
 The rest of this page is about the open files. You can download them, count them again and use them in your own work under each repository's license.
 
 ## Test one of our claims in one minute

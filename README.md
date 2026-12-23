@@ -2,7 +2,7 @@
 
 When buyers ask AI, does it name you?
 
-Broadcastwell is AI visibility software for companies. We ask five AI engines the questions your buyers ask, keep every answer, and write the page for each question that leaves you out. The five are ChatGPT, Claude, Perplexity, Google AI Overviews and Google AI Mode.
+Broadcastwell is AI visibility software for companies. We ask five AI engines the questions your buyers ask, keep every answer, and write pages for questions that leave you out. The five are ChatGPT, Claude, Perplexity, Google AI Overviews and Google AI Mode.
 
 [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers might ask, and you can change each one. No card and no account needed.
 
